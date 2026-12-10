@@ -6,4 +6,4 @@
 - [پروژه ۱: ربات مانیتورینگ یوتیوب (v1.1.0)](./01-youtube-monitor)
 - [پروژه ۲: ربات خلاصه‌ساز ویس با هوش مصنوعی Gemini (v1.0.0)](./02-voice-summarizer)
 
-💬 کانال اطلاع‌رسانی و فایل‌های دوره: [t.me/RimaFreeBot](https://t.me/RimaFreeBot)
+💬 کانال اطلاع‌رسانی و فایل‌های دوره: [t.me/RimaFreeTel](https://t.me/RimaFreeBot)
